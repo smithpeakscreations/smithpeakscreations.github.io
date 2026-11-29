@@ -34,7 +34,7 @@ app, everywhere.
 | ScoreKeep Pro | `scorekeeppro` | `6744083508` | Free | `smithpeakscreations+skprosupport@gmail.com` |
 | The Sport Pulse (**retired**) | `thesportpulse` | `6740729768` | $1.99 | `smithpeakscreations+spsupport@gmail.com` |
 | Home Centered | `homecentered` | `6797084066` | Free | `smithpeakscreations+hcsupport@gmail.com` |
-| MerryMind (**coming soon**, no App Store ID yet) | `merrymind` | — | Free | `smithpeakscreations+mmsupport@gmail.com` |
+| MerryMind | `merrymind` | `6840454775` | Free | `smithpeakscreations+mmsupport@gmail.com` |
 | 365 Strong (**retired**) | `365strong` | `6798088194` | Free | `smithpeakscreations+365strongsupport@gmail.com` |
 
 **Retired apps** (removed from the App Store, November 2026) keep their pages: the shipped
