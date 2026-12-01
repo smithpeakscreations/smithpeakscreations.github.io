@@ -1,7 +1,7 @@
 # smithpeakscreations.github.io
 
 Static site for [smithpeakscreations.com](https://smithpeakscreations.com), served from
-`main` by GitHub Pages. It is the public home for four iOS apps: a landing page per app
+`main` by GitHub Pages. It is the public home for five iOS apps: a landing page per app
 carrying an App Store link, an FAQ and a support address, plus the publicly-reachable
 privacy-policy and support URLs that App Store Connect requires. Apps that sell
 something also get a terms-of-use page.
@@ -34,6 +34,7 @@ app, everywhere.
 | ScoreKeep Pro | `scorekeeppro` | `6744083508` | Free | `smithpeakscreations+skprosupport@gmail.com` |
 | The Sport Pulse (**retired**) | `thesportpulse` | `6740729768` | $1.99 | `smithpeakscreations+spsupport@gmail.com` |
 | Home Centered | `homecentered` | `6797084066` | Free | `smithpeakscreations+hcsupport@gmail.com` |
+| MerryMind | `merrymind` | `6840454775` | Free | `smithpeakscreations+mmsupport@gmail.com` |
 | 365 Strong (**retired**) | `365strong` | `6798088194` | Free | `smithpeakscreations+365strongsupport@gmail.com` |
 
 **Retired apps** (removed from the App Store, November 2026) keep their pages: the shipped
@@ -58,6 +59,7 @@ rename, move, or extension-strip these files:
 - `/privacy/thesportpulse.html` &nbsp;&nbsp; `/apps/thesportpulse.html` &nbsp;&nbsp; `/terms/thesportpulse.html`
 - `/privacy/homecentered.html` &nbsp;&nbsp; `/apps/homecentered.html`
 - `/privacy/365strong.html` &nbsp;&nbsp; `/apps/365strong.html`
+- `/privacy/merrymind.html` &nbsp;&nbsp; `/apps/merrymind.html` &nbsp;&nbsp; `/terms/merrymind.html`
 
 `/privacy/365strong.html` is hard-coded in the 365 Strong app under Profile &rarr; About
 &rarr; Privacy Policy. `/privacy/homecentered.html` is hard-coded in Home Centered the same
