@@ -703,6 +703,17 @@ main {
     letter-spacing: 0;
 }
 
+/* A long support address wraps on a phone instead of widening the page. */
+.contact-band .btn,
+.prose a,
+.footer-links a {
+    overflow-wrap: anywhere;
+}
+
+.contact-band .btn {
+    text-align: center;
+}
+
 /* --------------------------------------------------------------------------
    11. Footer
    -------------------------------------------------------------------------- */
