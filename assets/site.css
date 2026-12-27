@@ -511,14 +511,20 @@ main {
     letter-spacing: -.4px;
 }
 
+/* The retired apps follow the current ones inside the same .apps column. */
+.section-head-retired {
+    margin-top: 20px;
+}
+
 .section-note {
     font: 400 11px var(--font-mono);
     color: var(--faint);
 }
 
+/* auto-fill, not auto-fit: a short row keeps the same card width as a full one. */
 .app-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     gap: 16px;
     align-items: stretch;
 }
@@ -597,11 +603,6 @@ main {
 .tag-accent-2 {
     color: var(--accent-2);
     background: var(--accent-2-soft);
-}
-
-.tag-retired {
-    color: var(--muted);
-    background: var(--line-soft);
 }
 
 .app-retired {
