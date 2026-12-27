@@ -1,7 +1,7 @@
 # smithpeakscreations.github.io
 
 Static site for [smithpeakscreations.com](https://smithpeakscreations.com), served from
-`main` by GitHub Pages. It is the public home for five iOS apps: a landing page per app
+`main` by GitHub Pages. It is the public home for six iOS apps: a landing page per app
 carrying an App Store link, an FAQ and a support address, plus the publicly-reachable
 privacy-policy and support URLs that App Store Connect requires. Apps that sell
 something also get a terms-of-use page.
@@ -35,11 +35,13 @@ app, everywhere.
 | The Sport Pulse (**retired**) | `thesportpulse` | `6740729768` | $1.99 | `smithpeakscreations+spsupport@gmail.com` |
 | Home Centered | `homecentered` | `6797084066` | Free | `smithpeakscreations+hcsupport@gmail.com` |
 | MerryMind | `merrymind` | `6840454775` | Free | `smithpeakscreations+mmsupport@gmail.com` |
+| Brookshelf | `brookshelf` | `6850964717` | Free | `smithpeakscreations+brookshelfsupport@gmail.com` |
 | 365 Strong (**retired**) | `365strong` | `6798088194` | Free | `smithpeakscreations+365strongsupport@gmail.com` |
 
 **Retired apps** (removed from the App Store, November 2026) keep their pages: the shipped
 binaries still link to the privacy and terms URLs. Their app pages show a "no longer
 available" notice instead of the badge, are `noindex`, and are dropped from the sitemap.
+Their homepage cards sit under "No longer available", below the current apps.
 
 Store links use the short canonical form `https://apps.apple.com/app/id<ID>` with no
 country segment, so they localise to the visitor's storefront.
@@ -50,7 +52,7 @@ country segment, so they localise to the visitor's storefront.
 opened straight off disk (`file://`). Hand-editing one file is the whole workflow — no
 npm, no bundler, no framework.
 
-**These nine URLs are immutable.** They are submitted inside App Store Connect
+**These fourteen URLs are immutable.** They are submitted inside App Store Connect
 listings — the `privacy/` files as each app's Privacy Policy URL, the `apps/` files as its
 Support URL — and several are additionally hard-coded inside the apps themselves. Do not
 rename, move, or extension-strip these files:
@@ -60,6 +62,7 @@ rename, move, or extension-strip these files:
 - `/privacy/homecentered.html` &nbsp;&nbsp; `/apps/homecentered.html`
 - `/privacy/365strong.html` &nbsp;&nbsp; `/apps/365strong.html`
 - `/privacy/merrymind.html` &nbsp;&nbsp; `/apps/merrymind.html` &nbsp;&nbsp; `/terms/merrymind.html`
+- `/privacy/brookshelf.html` &nbsp;&nbsp; `/apps/brookshelf.html`
 
 `/privacy/365strong.html` is hard-coded in the 365 Strong app under Profile &rarr; About
 &rarr; Privacy Policy. `/privacy/homecentered.html` is hard-coded in Home Centered the same
